@@ -1,4 +1,4 @@
-# PRISMA fácil
+# PRISMA
 
 Versión sencilla de PRISMA (Corporación Penser) para personas mayores: pocas cosas por pantalla, letra grande y un **menú a la izquierda, como en Netflix**, con las secciones de contenido: **Formación, E-Books, Podcast, Empoderamiento, Global Education by PENSER, Juegos y Actividades** (más Inicio y Mi cuenta). En pantallas chicas el menú se abre con el botón «Menú».
 
