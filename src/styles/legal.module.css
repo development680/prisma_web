@@ -1,0 +1,10 @@
+.pagina{min-height:100vh;background:#1b1a15;color:#f1eee2;padding:40px 20px 72px;font-size:18px;line-height:1.7}
+.hoja{max-width:760px;margin:0 auto}
+.hoja h1{font-family:var(--font-fraunces),serif;font-size:2.2rem;line-height:1.2;margin:18px 0 6px}
+.hoja h2{font-family:var(--font-fraunces),serif;font-size:1.35rem;margin:34px 0 8px;color:#c7d873}
+.hoja p,.hoja li{color:#d9d5c6}
+.hoja ul{padding-left:22px}
+.hoja a{color:#c7d873}
+.volver{display:inline-block;font-weight:700;text-decoration:none}
+.fecha{color:#a8a493!important;font-size:.9rem}
+.pie{margin-top:48px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:.9rem;color:#a8a493}

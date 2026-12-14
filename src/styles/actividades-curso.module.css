@@ -1,0 +1,57 @@
+/* Actividades calificadas y certificado, debajo de la portada de un curso. Mismos colores que curso-portada. */
+.ac {
+  --s1: #1c1c16;
+  --s2: #23241c;
+  --ink: var(--foreground);
+  --ink-soft: color-mix(in srgb, var(--foreground) 86%, transparent);
+  --ink-muted: color-mix(in srgb, var(--foreground) 66%, transparent);
+  --accent: #aebd52;
+  --accent-text: #c7d873;
+  --ok: #8fd18a;
+  --mal: #ff9a85;
+  --hair: rgba(245, 241, 230, 0.12);
+  --hair2: rgba(245, 241, 230, 0.2);
+  color: var(--ink);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  display: grid;
+  gap: 18px;
+  margin-top: 8px;
+  padding-bottom: 48px;
+}
+html[data-theme="claro"] .ac {
+  --s1: #ffffff;
+  --s2: #efece1;
+  --accent-text: #4f5c16;
+  --ok: #2f6b2a;
+  --mal: #b3402a;
+  --hair: rgba(28, 29, 22, 0.12);
+  --hair2: rgba(28, 29, 22, 0.2);
+}
+.ac :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.ac h2 { margin: 0; font-size: 1.6rem; }
+.ac p { margin: 0; }
+.sub { color: var(--ink-soft); }
+.tarjeta { background: var(--s1); border: 1px solid var(--hair); border-radius: 22px; padding: 20px 22px; display: grid; gap: 12px; }
+.cab { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+.cab h3 { margin: 0; font-size: 1.3rem; }
+.estado { padding: 6px 14px; border-radius: 999px; font-weight: 800; font-size: 0.95rem; background: var(--s2); border: 1px solid var(--hair2); white-space: nowrap; }
+.ok { color: var(--ok); border-color: var(--ok); }
+.mal { color: var(--mal); border-color: var(--mal); }
+.consigna { white-space: pre-line; color: var(--ink-soft); }
+.ac details { border-top: 1px solid var(--hair); padding-top: 10px; }
+.ac summary { cursor: pointer; font-weight: 800; padding: 6px 0; }
+.rubrica { margin: 8px 0 0; padding-left: 20px; color: var(--ink-soft); }
+.rubrica li { margin: 4px 0; }
+.resultado { background: var(--s2); border-radius: 16px; padding: 14px 16px; display: grid; gap: 8px; }
+.resultado b { font-size: 1.1rem; }
+.resultado ul { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+.form { display: grid; gap: 10px; border-top: 1px solid var(--hair); padding-top: 14px; }
+.form label { font-weight: 800; }
+.form input[type="url"], .form input[type="file"] { min-height: 52px; padding: 10px 14px; border-radius: 14px; border: 1px solid var(--hair2); background: var(--s2); color: var(--ink); font: inherit; width: 100%; }
+.boton { min-height: 54px; padding: 0 24px; border-radius: 999px; border: 0; background: var(--accent); color: #1c1d16; font: inherit; font-weight: 900; cursor: pointer; justify-self: start; text-decoration: none; display: inline-flex; align-items: center; }
+.boton:disabled { opacity: 0.6; cursor: wait; }
+.aviso { font-weight: 700; color: var(--accent-text); }
+.error { font-weight: 700; color: var(--mal); }
+.certificado { background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 22%, var(--s1)), var(--s1)); border: 1px solid var(--accent); border-radius: 22px; padding: 22px; display: grid; gap: 10px; }
+.certificado h3 { margin: 0; font-size: 1.4rem; }
